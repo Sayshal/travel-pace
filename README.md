@@ -1,6 +1,6 @@
 # Travel Pace
 
-![Travel Pace Calculator](https://wiki.3deathsaves.com/travel-pace/banner.png)
+![Travel Pace](https://wiki.3deathsaves.com/travel-pace/banner.png)
 
 ![GitHub release](https://img.shields.io/github/v/release/Sayshal/travel-pace?style=for-the-badge)
 ![GitHub Downloads (specific asset, all releases)](<https://img.shields.io/github/downloads/Sayshal/travel-pace/module.zip?style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white&logoSize=auto&label=Downloads%20(Total)&color=ff144f>)
@@ -56,7 +56,7 @@ Install through Foundry's module manager, or paste the manifest URL:
 5. Optional: drag a mount, vehicle, or party onto the Traveler panel, or pick one from the Transport dropdown. The pace label adjusts to that actor's speed.
 6. Send to Chat.
 
-To configure which actors appear in the Transport dropdown, open Configure Settings → Travel Pace Calculator → Configure Mounts & Vehicles. Pick from world NPCs, world vehicles, world groups, and vehicle actors in any installed compendium.
+To configure which actors appear in the Transport dropdown, open Configure Settings → Travel Pace → Configure Mounts & Vehicles. Pick from world NPCs, world vehicles, world groups, and vehicle actors in any installed compendium.
 
 ## Settings
 
