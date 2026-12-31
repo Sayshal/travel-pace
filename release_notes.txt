@@ -1,6 +1,7 @@
 ## Bug Fixes
 
-- Advance-time confirmation no longer shows a full day of rounded hours, such as 1 day 24 hours.
-- Chat card mount, modifier and effect rows use the theme's secondary text color, and the Days label in time mode is capitalized.
-- Creature land travel uses walk speed instead of the fastest of walk, burrow or climb, and falls back to burrow, then climb, only when walk speed is 0.
-- Transport dropdown appears whenever at least one traveller is available.
+- Entering a travel time for a traveller with no usable speed now shows "Cannot travel" in the calculator preview and chat card instead of a distance of 0.
+
+## Changes
+
+- ATLAS lists the module as "Travel Pace" instead of "Travel Pace Calculator".
