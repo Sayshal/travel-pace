@@ -172,7 +172,8 @@ export class TravelPaceApp extends HandlebarsApplicationMixin(ApplicationV2) {
     if (!this.#hasInput()) return _loc('TRAVELPACE.Preview.Empty');
     const result = TravelCalculator.calculateTravel(this.#getFormData());
     if (!result) return _loc('TRAVELPACE.Preview.Empty');
-    return result.mode === 'distance' ? result.output.timeFormatted : `${result.output.distance.toFixed(1)} ${result.output.unit}`;
+    if (result.mode === 'distance') return result.output.timeFormatted;
+    return result.output.distance ? `${result.output.distance.toFixed(1)} ${result.output.unit}` : _loc('TRAVELPACE.Time.Immobile');
   }
 
   /**

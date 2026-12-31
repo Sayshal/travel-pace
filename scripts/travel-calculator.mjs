@@ -79,13 +79,14 @@ export class TravelCalculator {
    */
   static async createChatMessage(result) {
     const distance = result.mode === 'distance' ? result.input.distance : Math.round(result.output.distance * 10) / 10;
+    const immobile = result.mode === 'time' && result.output.totalMinutes > 0 && !result.output.distance;
     const content = await foundry.applications.handlebars.renderTemplate(TEMPLATES.CHAT_MESSAGE, {
       result,
       paceLabel: result.speed.paced === false ? null : CONFIG.DND5E.travelPace[result.input.pace]?.label,
       showEffects: game.settings.get(MODULE.ID, SETTINGS.SHOW_EFFECTS) && !!result.paceEffect,
       mountEmbed: result.mountUuid ? `@UUID[${result.mountUuid}]` : null,
       mountSpeed: result.mountUuid ? formatMountSpeed(result.speed, result.input.pace) : null,
-      distanceText: `${distance} ${result.output.unit ?? result.input.unit}`,
+      distanceText: immobile ? _loc('TRAVELPACE.Time.Immobile') : `${distance} ${result.output.unit ?? result.input.unit}`,
       timeText: result.mode === 'distance' ? result.output.timeFormatted : formatTime(result.input.time),
       modifierLines: (result.modifiers ?? []).map((modifier) => TravelCalculator.#describeModifier(modifier))
     });
