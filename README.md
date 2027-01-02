@@ -25,7 +25,7 @@ A calculator dialog for D&D 5E travel pace. Convert a distance into how long the
 
 **Two calculation modes:** Distance → Time and Time → Distance, using the three SRD travel paces (Fast / Normal / Slow) with their standard multipliers.
 
-<img src="https://wiki.3deathsaves.com/travel-pace/calculator-dialog.png" alt="Travel Pace Calculator" width="750">
+<img src="https://wiki.3deathsaves.com/travel-pace/calculator-dialog.png" alt="The Travel Pace window" width="750">
 
 **Chat card:** Pace effects (Stealth / Perception disadvantage, etc.) included on the chat card by default.
 
